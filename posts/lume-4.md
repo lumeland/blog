@@ -143,6 +143,6 @@ There are some emerging initiatives to fork Deno, or create new runtimes inspire
 
 And finally, I will leave you with a music video from the Galician Rock Band Dakidarría for the song "Lume". The chorus says "Lume, máis Lume, moito máis Lume" (Lume, more Lume, much more Lume), which is the perfect song to illustrate the present and future of this static site generator.
 
-<iframe style="width:100%;aspect-ratio:560/315;height:auto;" width="560" height="315" src="https://www.youtube-nocookie.com/embed/xpE7iObjDZ4?si=EBhn7FYZIYZfbjNH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe style="width:100%;aspect-ratio:560/315;height:auto;" src="https://www.youtube-nocookie.com/embed/xpE7iObjDZ4?si=EBhn7FYZIYZfbjNH" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Thanks for reading, and keep luming!
