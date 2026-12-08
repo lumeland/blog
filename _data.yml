@@ -1,6 +1,8 @@
 home:
   welcome: 🔥 Updates
 
+lang: en
+
 metas:
   site: 🔥 Updates
   description: A blog to follow the updates of Lume, the static site generator for Deno
